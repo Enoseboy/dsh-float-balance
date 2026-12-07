@@ -12,10 +12,10 @@ Windows 桌面悬浮余额挂件，作为 DSH（DeepSeek Harness）插件安装�
 
 ## 安装
 
-从 [dshmarket.com](https://dshmarket.com) 搜索 `dsh-float-balance` 点安装，或者：
+从 [dshmarket.com](https://dshmarket.com) 搜索 `dsh-float-balance` 点安装，或者直接从源码装：
 
 ```sh
-dsh plugin add dsh-float-balance
+dsh plugin add https://github.com/Enoseboy/dsh-float-balance
 ```
 
 装完重启 Harness，右下角出现小球。卸载插件时挂件进程一并关掉。
@@ -51,7 +51,6 @@ dsh plugin add dsh-float-balance
 ```sh
 dsh plugin remove dsh-float-balance
 ```
-
 用户目录 `%USERPROFILE%\.dsh\dsh-float-balance` 不会被自动删除（里面是你的 key 和账本），要清干净手动删掉这个文件夹。
 
 ## 开发

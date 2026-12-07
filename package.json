@@ -26,6 +26,14 @@
     "windows"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Enoseboy/dsh-float-balance.git"
+  },
+  "homepage": "https://github.com/Enoseboy/dsh-float-balance#readme",
+  "bugs": {
+    "url": "https://github.com/Enoseboy/dsh-float-balance/issues"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
