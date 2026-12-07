@@ -1,0 +1,6 @@
+# dsh-float-balance bundle patch — inserts the plugin into the profile's layer stack.
+# id must equal the package name: storefront checks compare entry ids with the
+# package name, and a bare name would collide with another plugin's row.
+- insert:
+    - id: dsh-float-balance
+      name: 'dsh-float-balance'

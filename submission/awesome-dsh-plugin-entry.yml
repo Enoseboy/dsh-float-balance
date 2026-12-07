@@ -1,0 +1,10 @@
+# PR to https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+# file name: data/plugins/Enoseboy__dsh-float-balance.yml
+# one file, one plugin; do not edit the generated READMEs.
+url: https://github.com/Enoseboy/dsh-float-balance
+name: Enoseboy/dsh-float-balance
+category: usage
+icon: https://raw.githubusercontent.com/Enoseboy/dsh-float-balance/main/assets/icon-180.png
+description:
+  en: Windows desktop widget showing the DeepSeek account balance, with an off-peak schedule bar and a per-turn spend bubble.
+  zh: Windows 桌面悬浮挂件，显示 DeepSeek 账户余额，含峰谷时段条与每轮消耗气泡。

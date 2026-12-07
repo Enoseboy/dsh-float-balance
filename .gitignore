@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+*.tgz
+*.log
+*.log.1
+key.dat
+key.txt
+config.json
+history.json
+.DS_Store
+Thumbs.db
